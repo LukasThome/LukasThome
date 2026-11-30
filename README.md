@@ -17,7 +17,7 @@
 
 | Project | What it shows |
 |---|---|
-| [**qa-agent-specialist**](https://github.com/LukasThome/qa-agent-especialist) | Full test pyramid on Next.js 16: 156 unit tests (98% coverage), 40 Cypress component tests, BDD E2E, API tests, CI with coverage gates, SonarCloud and Trivy |
+| [**qa-agent-specialist**](https://github.com/LukasThome/qa-agent-specialist) | Full test pyramid on Next.js 16: 156 unit tests (98% coverage), 40 Cypress component tests, BDD E2E, API tests, CI with coverage gates, SonarCloud and Trivy |
 | [**bolao_marmiteiros**](https://github.com/LukasThome/bolao_marmiteiros) | Live app for a friend group's World Cup prediction pool: 138 tests on scoring, deadlines, result sync and a points ledger; CI coverage gate |
 | [**fan-passport**](https://github.com/LukasThome/fan-passport) | University group project (blockchain): 158 tests across smart contracts, business rules and API, with CI |
 | [**cannon-blitz-online**](https://github.com/LukasThome/cannon-blitz-online) | Multiplayer browser game built with strict TDD: pytest, BDD scenarios (pytest-bdd) and CI |
