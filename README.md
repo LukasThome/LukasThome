@@ -9,6 +9,7 @@
 
 - **Set up test automation from scratch:** Cypress (E2E, component, API), Vitest, with a test pyramid that fits your app
 - **Quality gates in CI:** GitHub Actions pipelines with coverage thresholds, SonarCloud and security scans that block bad merges
+- **Test infrastructure on GCP:** event-driven test pipelines as code (Terraform, Cloud Build, Pub/Sub, Cloud Scheduler), running only what a change affects
 - **API testing:** REST contracts, auth and permission checks, negative cases
 - **BDD:** turning requirements into Gherkin scenarios and automated step definitions
 - **Test audits:** review an existing suite, find the gaps and flaky tests, and leave a prioritized plan
@@ -18,6 +19,7 @@
 | Project | What it shows |
 |---|---|
 | [**qa-agent-specialist**](https://github.com/LukasThome/qa-agent-specialist) | Full test pyramid on Next.js 16: 156 unit tests (98% coverage), 40 Cypress component tests, BDD E2E, API tests, CI with coverage gates, SonarCloud and Trivy |
+| [**gcp-test-pipeline-terraform**](https://github.com/LukasThome/gcp-test-pipeline-terraform) | Test pipelines on GCP as code: Nx decides which teams a deploy affects, a schema-validated Pub/Sub topic fans out, each team owns its Cloud Build triggers; 24 Terraform tests on a mocked provider + contract and Nx tests |
 | [**bolao_marmiteiros**](https://github.com/LukasThome/bolao_marmiteiros) | Live app for a friend group's World Cup prediction pool: 138 tests on scoring, deadlines, result sync and a points ledger; CI coverage gate |
 | [**fan-passport**](https://github.com/LukasThome/fan-passport) | University group project (blockchain): 158 tests across smart contracts, business rules and API, with CI |
 | [**cannon-blitz-online**](https://github.com/LukasThome/cannon-blitz-online) | Multiplayer browser game built with strict TDD: pytest, BDD scenarios (pytest-bdd) and CI |
