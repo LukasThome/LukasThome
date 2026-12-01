@@ -36,4 +36,4 @@
 ### Let's talk
 
 Available for freelance QA and test automation projects.
-💼 [LinkedIn](https://www.linkedin.com/in/lucas-thom%C3%A9/) · ✉️ [lucasthomedasilva@gmail.com](mailto:lucasthomedasilva@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/lucasthomes/) · ✉️ [lucasthomedasilva@gmail.com](mailto:lucasthomedasilva@gmail.com)
